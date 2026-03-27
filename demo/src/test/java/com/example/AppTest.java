@@ -48,7 +48,7 @@ public class AppTest
             con = DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/online_exam",
                 "root",
-                "your_password"
+                "NewPassword123!"
             );
 
             System.out.println("DB Connected (BeforeAll)");
